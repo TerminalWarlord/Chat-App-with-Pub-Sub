@@ -1,0 +1,30 @@
+{
+  "name": "chat-backend-with-pubsub",
+  "version": "1.0.0",
+  "description": "A backend for chatting app with websocket and redis, pubsub for scaling",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx tsc -b && node ./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TerminalWarlord/Chat-App-with-Pub-Sub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TerminalWarlord/Chat-App-with-Pub-Sub/issues"
+  },
+  "homepage": "https://github.com/TerminalWarlord/Chat-App-with-Pub-Sub#readme",
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "redis": "^5.9.0",
+    "ws": "^8.18.3"
+  }
+}
